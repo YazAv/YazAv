@@ -51,14 +51,13 @@
   <!-- Databases & Embedded -->
   <img src="https://skillicons.dev/icons?i=mysql,arduino,vscode,git&theme=dark" height="42" />
   <br/>
-  <code>[SYSTEMS: MySQL • MSSQL • ESP32 / Arduino • Git]</code>
+  <code>[SYSTEMS: MySQL • MSSQL •  / Arduino • Git]</code>
 
 </div>
 
 <br/>
 
 ---
-
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:2e1065,100:090714&height=30&section=footer" width="100%"/>
