@@ -51,7 +51,7 @@
   <!-- Databases & Embedded -->
   <img src="https://skillicons.dev/icons?i=mysql,arduino,vscode,git&theme=dark" height="42" />
   <br/>
-  <code>[SYSTEMS: MySQL • MSSQL •  / Arduino • Git]</code>
+  <code>[SYSTEMS: MySQL • MSSQL •VS  / Arduino • Git]</code>
 
 </div>
 
