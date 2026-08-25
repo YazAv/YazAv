@@ -1,54 +1,39 @@
-<div align="center">
+# ¡Hola! Soy Yazmin Vasquez 👋
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,100:00e5ff&height=220&section=header&text=YAZMIN%20VASQUEZ&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20IoT%20Architect&descFontSize=18&descAlignY=62&descAlign=50" width="100%"/>
-
-  <p align="center">
-    <code>const engineer = { focus: ["Scalable Web", "IoT Systems", "DB Architecture"], status: "Building cool tech" };</code>
-  </p>
-
-  <!-- Quick Social Badges -->
-  <a href="https://www.linkedin.com/in/yazmin-areli-vasquez-garc%C3%ADa-408536297">
-    <img src="https://img.shields.io/badge/LinkedIn-00E5FF?style=for-the-badge&logo=linkedin&logoColor=090d16" alt="LinkedIn"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Mexico-10141d?style=for-the-badge&logo=googlemaps&logoColor=00e5ff" alt="Location"/>
-
-</div>
-
-<br/>
-
-### ⚡ Core Stack & Technologies
-
-<div align="left">
-
-| Dominio | Tecnologías |
-| :--- | :--- |
-| **Backend & Core** | <img src="https://skillicons.dev/icons?i=php,py,js,cpp" /> |
-| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql" /> `MSSQL` |
-| **Hardware / IoT** | <img src="https://skillicons.dev/icons?i=arduino" /> `ESP32` `Sensors & Actuators` |
-| **Dev & Tools** | <img src="https://skillicons.dev/icons?i=vscode,git,github" /> |
-
-</div>
-
-<br/>
+Estudiante de **Ingeniería en Sistemas Computacionales** enfocada en desarrollo web Full Stack, bases de datos y soluciones IoT. Me apasiona diseñar arquitecturas eficientes, interfaces modernas e integrar hardware con software.
 
 ---
 
-### 🛰️ Featured Systems & Projects
+### 🛠️ Tecnologías y Herramientas
 
-```yaml
-01_VitalGymSoft:
-  type: "Full Stack / Biometrics"
-  desc: "Sistema integral de gestión deportiva con autenticación biométrica y roles de usuario."
-  stack: ["PHP", "MySQL", "JavaScript", "Hardware Biométrico"]
+**Lenguajes & Backend:**  
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-02_BioSphere_Control:
-  type: "IoT Ecosystem"
-  desc: "Plataforma de automatización y telemetría climática en tiempo real para terrarios."
-  stack: ["ESP32", "C++", "PHP", "MySQL", "REST API"]
+**Frontend:**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-03_Network_Architecture:
-  type: "Infrastructure & Security"
-  desc: "Diseño y segmentación de redes corporativas (VLANs, STP, Routing dinámico)."
-  stack: ["Cisco Packet Tracer", "Structured Cabling"]
+**Bases de Datos:**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**Hardware & IoT:**  
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
+---
+
+### 🚀 Proyectos Destacados
+
+* **VitalGymSoft / Vital GYM:** Sistema de gestión integral para gimnasios con control de membresías y autenticación biométrica.
+* **BioSphere Control:** Sistema de monitoreo ambiental automatizado para terrarios mediante ESP32, sensores climáticos y dashboard web.
+* **MedCard:** Plataforma web para la gestión y seguimiento digital de historiales médicos.
+
+---
+
+### 📫 Conectemos
+
+* [LinkedIn](https://www.linkedin.com/in/yazmin-areli-vasquez-garc%C3%ADa-408536297)
