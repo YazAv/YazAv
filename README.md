@@ -51,4 +51,4 @@
 03_Network_Architecture:
   category: "Infrastructure"
   summary: "Diseño y estructuración de redes corporativas con segmentación de VLANs y enrutamiento dinámico."
-  stack: ["Cisco Packet Tracer", "Structured Cabling"]
+  stack: ["Cisco Packet Tracer", "Structured Cabling"] 
