@@ -24,56 +24,92 @@
 
 ---
 
-### 🕹️ Skill Tree & HUD
+### 🕹️ Skill Arsenal *(Haz clic en cada categoría para explorar)*
 
-<div align="center">
+<details open>
+  <summary><b>🟣 Backend & Lógica Central</b> <code>[Ver tecnologías]</code></summary>
+  <br/>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=php,py,js,cpp&theme=dark" />
+    <br/><br/>
+    <code>PHP / Python / JavaScript / C++</code>
+  </div>
+</details>
 
-| Skill Domain | Tech Arsenal | Level |
-| :--- | :--- | :---: |
-| **Backend & Logic** | <img src="https://skillicons.dev/icons?i=php,py,js,cpp&theme=dark" /> | `████████░░` 80% |
-| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" /> | `█████████░` 85% |
-| **Data Engine** | <img src="https://skillicons.dev/icons?i=mysql&theme=dark" /> `MSSQL` | `███████░░░` 75% |
-| **IoT & Embedded** | <img src="https://skillicons.dev/icons?i=arduino&theme=dark" /> `ESP32` `Sensors` | `████████░░` 80% |
-| **Tooling & Ops** | <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" /> | `█████████░` 90% |
+<details>
+  <summary><b>🟣 Frontend & UI/UX</b> <code>[Ver tecnologías]</code></summary>
+  <br/>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" />
+    <br/><br/>
+    <code>HTML5 / CSS3 / Bootstrap / Responsive Web</code>
+  </div>
+</details>
 
-</div>
+<details>
+  <summary><b>🟣 Bases de Datos & Modelado</b> <code>[Ver tecnologías]</code></summary>
+  <br/>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+    <br/><br/>
+    <code>MySQL / SQL Server / Normalización / Consultas Avanzadas</code>
+  </div>
+</details>
 
-<br/>
+<details>
+  <summary><b>🟣 Hardware, IoT & Redes</b> <code>[Ver tecnologías]</code></summary>
+  <br/>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=arduino&theme=dark" />
+    <br/><br/>
+    <code>ESP32 / Arduino / Sensores & Actuadores / Cisco Packet Tracer</code>
+  </div>
+</details>
+
+<details>
+  <summary><b>🟣 Herramientas & Entorno Dev</b> <code>[Ver tecnologías]</code></summary>
+  <br/>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+    <br/><br/>
+    <code>VS Code / Git / GitHub / Control de Versiones</code>
+  </div>
+</details>
 
 ---
 
-### 📂 Quest Log & Proyectos *(Click para desplegar)*
+### 📂 Proyectos Destacados *(Haz clic para desplegar detalles)*
 
 <details>
-  <summary><b>🟣 01. VitalGymSoft</b> — <i>Sistema de Gestión Deportiva & Biométrica</i></summary>
+  <summary><b>⚡ 01. VitalGymSoft</b> — <i>Sistema de Gestión Deportiva & Biométrica</i></summary>
   <br/>
   <blockquote>
-    <b>Descripción:</b> Plataforma integral orientada a la administración de usuarios, membresías y validación biométrica de accesos.<br/>
-    <b>Tech Stack:</b> <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Biometric HW</code>
+    Plataforma orientada a la administración de usuarios, membresías y validación biométrica de accesos.<br/><br/>
+    <b>Stack:</b> <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Biometric HW</code>
   </blockquote>
 </details>
 
 <details>
-  <summary><b>🟣 02. BioSphere Control</b> — <i>Ecosistema IoT para Terrarios</i></summary>
+  <summary><b>⚡ 02. BioSphere Control</b> — <i>Ecosistema IoT para Terrarios</i></summary>
   <br/>
   <blockquote>
-    <b>Descripción:</b> Sistema de automatización climática, telemetría de temperatura/humedad en tiempo real y panel de control remoto.<br/>
-    <b>Tech Stack:</b> <code>ESP32</code> <code>C++</code> <code>PHP</code> <code>MySQL</code> <code>Sensors</code>
+    Automatización climática, telemetría de temperatura/humedad en tiempo real y panel de control web remoto.<br/><br/>
+    <b>Stack:</b> <code>ESP32</code> <code>C++</code> <code>PHP</code> <code>MySQL</code> <code>Sensores</code>
   </blockquote>
 </details>
 
 <details>
-  <summary><b>🟣 03. Enterprise Network Architecture</b> — <i>Infraestructura de Redes</i></summary>
+  <summary><b>⚡ 03. Enterprise Network Architecture</b> — <i>Infraestructura de Redes</i></summary>
   <br/>
   <blockquote>
-    <b>Descripción:</b> Diseño, simulación y segmentación de redes corporativas utilizando VLANs, STP y enrutamiento dinámico.<br/>
-    <b>Tech Stack:</b> <code>Cisco Packet Tracer</code> <code>Structured Cabling</code> <code>Routing</code>
+    Diseño, simulación y segmentación de redes corporativas utilizando VLANs, STP y enrutamiento dinámico.<br/><br/>
+    <b>Stack:</b> <code>Cisco Packet Tracer</code> <code>Structured Cabling</code> <code>Routing</code>
   </blockquote>
 </details>
 
 ---
 
-### 📊 Telemetría & Actividad
+### 📊 Telemetría en Tiempo Real
 
 <div align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=YazAv&show_icons=true&theme=nord&hide_border=true&bg_color=090714&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" height="155" alt="Stats" />
