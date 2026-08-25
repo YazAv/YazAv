@@ -59,45 +59,6 @@
 
 ---
 
-### 📂 Quest Log // Featured Projects *(Click para desplegar)*
-
-<details open>
-  <summary><b>🟣 01. VitalGymSoft</b> — <i>Sistema de Gestión Deportiva & Biométrica</i></summary>
-  <br/>
-  <blockquote>
-    <b>Directiva:</b> Plataforma web integral para la administración deportiva, membresías, reportería y autenticación de accesos vía lector biométrico.<br/><br/>
-    <b>Loot (Stack):</b> <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Biometric HW</code>
-  </blockquote>
-</details>
-
-<details>
-  <summary><b>🟣 02. BioSphere Control</b> — <i>Ecosistema IoT para Terrarios</i></summary>
-  <br/>
-  <blockquote>
-    <b>Directiva:</b> Automatización climática y telemetría de temperatura/humedad en tiempo real con control remoto web.<br/><br/>
-    <b>Loot (Stack):</b> <code>ESP32</code> <code>C++</code> <code>PHP</code> <code>MySQL</code> <code>Sensors</code>
-  </blockquote>
-</details>
-
-<details>
-  <summary><b>🟣 03. Enterprise Network Architecture</b> — <i>Infraestructura & Redes</i></summary>
-  <br/>
-  <blockquote>
-    <b>Directiva:</b> Simulación y estructuración de redes corporativas con segmentación VLANs, STP y enrutamiento dinámico.<br/><br/>
-    <b>Loot (Stack):</b> <code>Cisco Packet Tracer</code> <code>Structured Cabling</code> <code>Routing</code>
-  </blockquote>
-</details>
-
----
-
-### 📊 System Telemetry & Live Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=YazAv&show_icons=true&theme=nord&hide_border=true&bg_color=090714&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" height="155" alt="Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=YazAv&layout=compact&theme=nord&hide_border=true&bg_color=090714&title_color=c084fc&text_color=e9d5ff" height="155" alt="Top Languages" />
-</div>
-
-<br/>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:2e1065,100:090714&height=30&section=footer" width="100%"/>
