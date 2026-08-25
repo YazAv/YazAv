@@ -1,39 +1,54 @@
-# ¡Hola! Soy Yazmin Vasquez 👋
+<div align="center">
 
-Estudiante de **Ingeniería en Sistemas Computacionales** enfocada en desarrollo web Full Stack, bases de datos y soluciones IoT. Me apasiona diseñar arquitecturas eficientes, interfaces modernas e integrar hardware con software.
+  <!-- Header Banner Morado Neón / Negro -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0914,50:4c1d95,100:a855f7&height=220&section=header&text=YAZMIN%20VASQUEZ&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20IoT&descFontSize=18&descAlignY=62&descAlign=50" width="100%"/>
+
+  <p align="center">
+    <code>const dev = { focus: ["Web Architecture", "IoT Systems", "DB Management"], status: "Active" };</code>
+  </p>
+
+  <!-- Badges en tonos violeta y morado -->
+  <a href="https://www.linkedin.com/in/yazmin-areli-vasquez-garc%C3%ADa-408536297">
+    <img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <img src="https://img.shields.io/badge/Location-Mexico-181028?style=for-the-badge&logo=googlemaps&logoColor=c084fc" alt="Location"/>
+
+</div>
+
+<br/>
+
+### 🔮 Tech Stack & Tools
+
+<div align="left">
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **Backend & Core** | <img src="https://skillicons.dev/icons?i=php,py,js,cpp" /> |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql" /> `MSSQL` |
+| **IoT & Embedded** | <img src="https://skillicons.dev/icons?i=arduino" /> `ESP32` `Hardware Sensors` |
+| **Dev Environment**| <img src="https://skillicons.dev/icons?i=vscode,git,github" /> |
+
+</div>
+
+<br/>
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+### ⚡ Core Projects
 
-**Lenguajes & Backend:**  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+```yaml
+01_VitalGymSoft:
+  category: "Full Stack & Biometrics"
+  summary: "Plataforma de administración deportiva con control de accesos e integración de sensores biométricos."
+  stack: ["PHP", "MySQL", "JavaScript", "Biometric Integration"]
 
-**Frontend:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+02_BioSphere_Control:
+  category: "IoT Automation"
+  summary: "Ecosistema de monitoreo ambiental para terrarios con telemetría en tiempo real y panel de control web."
+  stack: ["ESP32", "C++", "PHP", "MySQL"]
 
-**Bases de Datos:**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-**Hardware & IoT:**  
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
----
-
-### 🚀 Proyectos Destacados
-
-* **VitalGymSoft / Vital GYM:** Sistema de gestión integral para gimnasios con control de membresías y autenticación biométrica.
-* **BioSphere Control:** Sistema de monitoreo ambiental automatizado para terrarios mediante ESP32, sensores climáticos y dashboard web.
-* **MedCard:** Plataforma web para la gestión y seguimiento digital de historiales médicos.
-
----
-
-### 📫 Conectemos
-
-* [LinkedIn](https://www.linkedin.com/in/yazmin-areli-vasquez-garc%C3%ADa-408536297)
+03_Network_Architecture:
+  category: "Infrastructure"
+  summary: "Diseño y estructuración de redes corporativas con segmentación de VLANs y enrutamiento dinámico."
+  stack: ["Cisco Packet Tracer", "Structured Cabling"]
